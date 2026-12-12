@@ -1,0 +1,54 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+Frozen modules verified (MD5).
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+G0: PASS
+Frozen modules verified (MD5).
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+Geometry R: 50 seeds done (1677 s)
+Frozen modules verified (MD5).
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+Geometry V: 50 seeds done (2196 s)
+G0: PASS   G1: PASS   G2: PASS (worst fraction 0.00)
+Done in 2196.1 s. Overall verdict: SUPPORTED

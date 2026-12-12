@@ -1,0 +1,17 @@
+ID,Tier,Description,Criterion,Value,Status
+G0,Gate,Geometry identity and reproduction of the published v3.7 per-seed rows (seeds 150-199),,,PASS
+G1,Gate,"Structural checks per geometry (seeds 250-299, calibration 300-349)",,,PASS
+G2,Gate,Ceiling criterion for the two-stage optima,,,PASS
+C1,Core,"In the VELO geometry the 3% budget with a held-out threshold costs under 1% (M, x = 0)","mean rho_V,ho(0.97) < 1.01",1.0045546447,CONFIRMED
+C2,Core,"In the VELO geometry the mean achieved signal retention at the 3% budget, held-out threshold, is at least 96.5% (M, x = 0)","mean eps1_V,ho(0.97) >= 0.965",0.9703148133,CONFIRMED
+C3,Core,"At the 3% budget, held-out threshold, the VELO geometry sends a larger fraction to the full fit than the reference geometry (M, x = 0, same seeds)","mean f_fit_V,ho(0.97) > mean f_fit_R,ho(0.97)","[0.8293887583, 0.1088644168]",CONFIRMED
+C4,Core,"In the VELO geometry the 2% budget with a held-out threshold costs under 0.5% (M, x = 0)","mean rho_V,ho(0.98) < 1.005",1.0040640072,CONFIRMED
+S1,Secondary,"The reference geometry reproduces the v3.7 3% result on the new seeds: held-out cost under 1% (M, x = 0)","mean rho_R,ho(0.97) < 1.01",1.0000249183,CONFIRMED
+S2,Secondary,"The reference geometry sends under 30% to the full fit at the 3% budget, held-out threshold (M, x = 0)","mean f_fit_R,ho(0.97) < 0.30",0.1088644168,CONFIRMED
+S3,Secondary,"In the VELO geometry most lost signal lies inside a material band at the 3% budget, held-out threshold (M, x = 0)","pooled in-band share of lost signal, V, ho, eps* = 0.97, > 0.5",0.7136842105,CONFIRMED
+S4,Secondary,"In the VELO geometry the cost rises from the 3% to the 3.5% budget, in-sample threshold (M, x = 0)",mean rho_V(0.965) > mean rho_V(0.97),"[1.0047101171, 1.0045632899]",CONFIRMED
+S5,Secondary,"In the VELO geometry held-out and in-sample costs agree at the 3% budget (M, x = 0)","|mean (UL_2s,ho - UL_2s) / UL_full, V, eps* = 0.97| < 0.002",-8.6452e-06,CONFIRMED
+S6,Secondary,"The position term alone is further from the full tag in the VELO geometry than in the reference geometry (M, x = 0)",mean (UL_pos / UL_full)_V > mean (UL_pos / UL_full)_R,"[0.9860798341, 1.0337584564]",REFUTED
+D1,Diagnostic,"In the VELO geometry the 3% held-out cost stays under 1% at the largest overlay (M, x = 400)","mean rho_V,ho(0.97, x = 400) < 1.01",1.0122601233,REFUTED
+D2,Diagnostic,"In the VELO geometry the mean achieved signal retention deviates from every held-out target by less than 0.5 pp (M, x = 0)","max over eps* of |mean eps1_V,ho - eps*| < 0.005",0.0003148133,CONFIRMED
+OVERALL,,Overall verdict,,,SUPPORTED
